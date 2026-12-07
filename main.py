@@ -11,14 +11,15 @@ inside the 199-character gate. The claim is specific and arguable
 they removed the typing bottleneck that used to cap how much
 unreviewed code a single person could push into production —
 and it is stated flat, with no qualifiers, because the brief
-punishes hedging and rewards a line a colleague would repeat.
+punishes hedging and rewards a line a colleague would repeat
+in a design review without softening it first.
 """
 
 LINE = "AI coding agents didn't make weak engineers faster \u2014 they removed the typing bottleneck that used to limit how much unreviewed code one person could ship."
 
 
 def hot_take() -> str:
-    """Return the hot take (one unhedged sentence)."""
+    """Return the hot take: one unhedged sentence, nothing else."""
     return LINE
 
 
