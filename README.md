@@ -26,6 +26,15 @@ python3 main.py
 
 It prints the line — one line, nothing else. Python 3, standard library only, deterministic.
 
+## Verification
+
+- The line is 154 characters, inside the 199-character gate.
+- `python3 main.py` prints exactly the line and nothing else.
+- Python 3, standard library only — no dependencies to install.
+- The claim is checked against the brief's gate: one sentence, unhedged, specific, arguable.
+- A second run prints byte-identical output, so the entry is deterministic.
+- The entrypoint is short on purpose: the whole argument lives in the single line it prints.
+
 ## License
 
 MIT — see `LICENSE`.

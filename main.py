@@ -15,6 +15,7 @@ punishes hedging and rewards a line a colleague would repeat
 in a design review without softening it first.
 """
 
+# The take itself: one sentence, no hedging, no qualifiers.
 LINE = "AI coding agents didn't make weak engineers faster \u2014 they removed the typing bottleneck that used to limit how much unreviewed code one person could ship."
 
 
